@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/87336f0e-49fe-4290-900e-b9c09d6ae9be>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> f6344a97-fc1a-43de-9ba4-1d25d3b761f9
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> f6344a97-fc1a-43de-9ba4-1d25d3b761f9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 5af5cfc4-83e4-4131-92ae-61cf00ed7c50
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/5af5cfc4-83e4-4131-92ae-61cf00ed7c50>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: bdaac481-a2ca-4806-81ab-783e8501161a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fadeDuration: false
+    floatDistance: false
+    floatDuration: false
+    floatRotation: false
+    floatingCount: false
+    floatingElementsParent: false
+    floatingTextures: false
+    headCenter: false
+    headFollow: false
+    headLerpSpeed: false
+    parent: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - parent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      floatingElementsParent: !<reference.SceneObject[]>
+        []
+      floatingCount: 12
+      floatingTextures: !<reference.Texture[]>
+        []
+      floatDistance: 0.250000
+      floatRotation: !<float> 3.000000
+      floatDuration: !<float> 2.000000
+      fadeDuration: !<float> 1.000000
+      headCenter: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      headFollow: !<float> 1.000000
+      headLerpSpeed: !<float> 3.000000
+  ScriptTypes:
+    -
+      {}

@@ -1,7 +1,5 @@
 //@input SceneObject parent
 
-//@input Asset.Material[] quizzMaterials
-
 //@ui {"widget":"separator"}
 //@ui {"widget":"label", "label":"TIME SETTINGS "}
 //@input float animDuration = 0.5
@@ -10,7 +8,8 @@
 //@input float resetDelay = 1
 //@input float reactivateTrackingDelay = 1
 //@input float endOfQuizzDelay = 1
-//@input float beforeStart = 1
+// delay before the head tracking starts (intro visible, nothing happens)
+//@input float beforeStart = 2
 
 //@ui {"widget":"separator"}
 //@ui {"widget":"label", "label":"ANIMATION SETTINGS "}
@@ -32,20 +31,20 @@
 //@input Component.VFXComponent particlesRight
 
 //@ui {"widget":"separator"}
-//@ui {"widget":"label", "label":"QUESTIONS "}
-//@input Asset.Texture[] question
+//@ui {"widget":"label", "label":"INTRO "}
+// "Penche la tête", "Sur quel produit ?" and the tilt head hint : hidden at the first head tilt
+//@input Asset.Material[] introMaterials
+//@input float introFadeDuration = 0.5
+
 //@ui {"widget":"separator"}
-//@input Asset.Texture[] answerLeftTexture
-//@ui {"widget":"separator"}
-//@input Asset.Texture[] answerRightTexture
+//@ui {"widget":"label", "label":"QUIZZ "}
+// all the product textures : the pairs are drawn at random from this list
+//@input Asset.Texture[] quizzTextures
+//@input int roundCount = 4 {"widget":"slider", "min":1, "max":8, "step":1}
 
 //@ui {"widget":"separator"}
 //@ui {"widget":"label", "label":"SOUNDS "}
 //@input Component.AudioComponent answerSelect
-//@input Component.AudioComponent questionPop
-
-//@ui {"widget":"separator"}
-//@input SceneObject tiltHint
 
 //_________________________Director Setup_________________________//
 script.subScene = new global.SubScene(script, script.parent);
@@ -57,11 +56,13 @@ script.subScene.SetUpdate(Update);
 
 var headPanelLeft = null;
 var headPanelRight = null;
-const numberRound = script.question.length;
-print("number round: " + numberRound);
+// number of rounds of the current game, set in drawPairs()
+let numberRound = 0;
 let currentRound = 0;
-
-const questionMaterial = script.quizzMaterials[0];
+// pairs drawn at the start of each game : [[leftTexture, rightTexture], ...]
+let pairs = [];
+// true while "Penche la tête", "Sur quel produit ?" and the tilt hint are shown
+let introVisible = false;
 
 // to calculate rotation
 const baseRotationQuat = quat.fromEulerVec(new vec3(0, 0, 0));
@@ -70,8 +71,12 @@ const targetRotationQuat_Right = quat.fromEulerVec(new vec3(0, 0, -Math.PI * scr
 
 //________Caller________//
 const activateTrackingCaller = script.subScene.CreateCaller("activateTrackingEvent", 0);
-const nextQuestionCaller = script.subScene.CreateCaller("nextQuestionEvent", 0);
+const nextRoundCaller = script.subScene.CreateCaller("nextRoundEvent", 0);
 const endOfQuizzCaller = script.subScene.CreateCaller("endOfQuizzEvent", 0);
+// sends the number of rounds at the start of the game
+const quizzStartCaller = script.subScene.CreateCaller("quizzStartEvent", 0);
+// sends the points won by an answer (always 1 : every answer is a good one)
+const answerCaller = script.subScene.CreateCaller("answerEvent", 0);
 
 //________Listener________//
 const headMoveListener = script.subScene.CreateListener("headMoveEvent", OnHeadMove);
@@ -79,26 +84,20 @@ const headMoveListener = script.subScene.CreateListener("headMoveEvent", OnHeadM
 
 const beforeStartDelay = script.subScene.CreateEvent("DelayedCallbackEvent", function () {
   activateTrackingCaller.Call(1);
-  fadeTiltHint.GoTo(0);
 });
 
-//____FadeImageDelay____//
-const FadeInEvent = script.subScene.CreateEvent("DelayedCallbackEvent", function () {
-  fadeQuizzAnim.GoTo(0);
-
+//____RoundDelay____//
+const EndOfRoundEvent = script.subScene.CreateEvent("DelayedCallbackEvent", function () {
   if (currentRound >= numberRound) {
     print("End of the quizz");
     EndOfQuizzEvent.event.reset(script.endOfQuizzDelay);
     return;
   }
-  FadeOutEvent.event.reset(script.resetDelay);
+  NextRoundEvent.event.reset(script.resetDelay);
 });
 
-const FadeOutEvent = script.subScene.CreateEvent("DelayedCallbackEvent", function () {
-  questionMaterial.mainPass.baseTex = script.question[currentRound];
-  fadeQuizzAnim.GoTo(1);
-  script.questionPop.play(1);
-  nextQuestionCaller.Call();
+const NextRoundEvent = script.subScene.CreateEvent("DelayedCallbackEvent", function () {
+  nextRoundCaller.Call();
   ReactivateTrackingEvent.event.reset(script.reactivateTrackingDelay);
 });
 
@@ -116,29 +115,37 @@ function Start() {}
 
 function OnLateStart() {
   Instantiation();
-  questionMaterial.mainPass.baseTex = script.question[currentRound];
-  fadeQuizzAnim.GoTo(1);
+  drawPairs();
+  quizzStartCaller.Call(numberRound);
+
+  // first pair already above the head
+  headPanelLeft.applyRoundTexture();
+  headPanelRight.applyRoundTexture();
   headPanelRight.anims.fade.GoTo(1);
   headPanelLeft.anims.fade.GoTo(1);
+
+  // intro texts + tilt hint
+  introVisible = true;
+  fadeIntroAnim.GoTo(1);
+
+  // nothing happens until the head tracking starts
   beforeStartDelay.event.reset(script.beforeStart);
-  fadeTiltHint.GoTo(1);
 }
 
 function Update() {}
 function Stop() {
-  fadeQuizzAnim.Reset();
-  fadeTiltHint.Reset();
   currentRound = 0;
+  pairs = [];
+  introVisible = false;
+  fadeIntroAnim.Reset();
 
   if (headPanelRight) {
     headPanelRight.resetAnimations();
-    headPanelRight.resetPanelTexture();
     headPanelRight._selected = false;
   }
 
   if (headPanelLeft) {
     headPanelLeft.resetAnimations();
-    headPanelLeft.resetPanelTexture();
     headPanelLeft._selected = false;
   }
 }
@@ -167,33 +174,78 @@ function OnHeadMove(value) {
 }
 
 function onLeftChoice() {
+  onAnswer();
   headPanelLeft.selected();
   headPanelRight.notSelected();
-  FadeInEvent.event.reset(script.betweenRoundDelay);
+  EndOfRoundEvent.event.reset(script.betweenRoundDelay);
 }
 
 function onRightChoice() {
+  onAnswer();
   headPanelRight.selected();
   headPanelLeft.notSelected();
-  FadeInEvent.event.reset(script.betweenRoundDelay);
+  EndOfRoundEvent.event.reset(script.betweenRoundDelay);
+}
+
+function onAnswer() {
+  // the first answer also hides the intro
+  hideIntro();
+  answerCaller.Call(1);
+}
+
+function hideIntro() {
+  if (!introVisible) return;
+  introVisible = false;
+  fadeIntroAnim.GoTo(0);
+}
+
+// draws numberRound random pairs from quizzTextures, a texture is never used twice
+function drawPairs() {
+  const textureCount = script.quizzTextures.length;
+  const maxRound = Math.floor(textureCount / 2);
+  numberRound = Math.min(Math.max(script.roundCount, 1), maxRound);
+  if (numberRound < script.roundCount) {
+    print("WARNING: only " + textureCount + " quizz textures, number of rounds limited to " + numberRound);
+  }
+
+  // shuffle a copy of the textures (Fisher-Yates)
+  const shuffled = [];
+  for (let i = 0; i < textureCount; i++) {
+    shuffled.push(script.quizzTextures[i]);
+  }
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = shuffled[i];
+    shuffled[i] = shuffled[j];
+    shuffled[j] = tmp;
+  }
+
+  // take them two by two
+  pairs = [];
+  for (let round = 0; round < numberRound; round++) {
+    pairs.push([shuffled[round * 2], shuffled[round * 2 + 1]]);
+  }
+  print("number round: " + numberRound);
+}
+
+function getPairTexture(isLeft, round) {
+  const pair = pairs[round];
+  if (!pair) return null;
+  return isLeft ? pair[0] : pair[1];
 }
 
 //___________________________Animations_________________________//
 
-const fadeQuizzAnim = new Animation(script.getSceneObject(), 0.5, (ratio) => {
-  script.quizzMaterials.forEach((material) => {
+const fadeIntroAnim = new Animation(script.getSceneObject(), script.introFadeDuration, (ratio) => {
+  script.introMaterials.forEach((material) => {
     material.mainPass.alphaRatio = ratio;
   });
-});
-
-const fadeTiltHint = new Animation(script.getSceneObject(), 0.5, (ratio) => {
-  script.tiltHint.getComponent("Component.Image").mainPass.alphaRatio = ratio;
 });
 
 //__________________________Classes_____________________________//
 
 class HeadPanel {
-  constructor(parentObject, imageObject, flareObject, isLeft, targetRotation, answerTexture, particleEmitter) {
+  constructor(parentObject, imageObject, flareObject, isLeft, targetRotation, particleEmitter) {
     this._parentObject = parentObject;
     this._imageObject = imageObject;
     this._flareObject = flareObject;
@@ -201,7 +253,6 @@ class HeadPanel {
 
     this._isLeft = isLeft;
     this._targetRotation = targetRotation;
-    this._answerTexture = answerTexture;
     this._selected = false;
 
     this._resetDelay = script.subScene.CreateEvent("DelayedCallbackEvent", this.resetPanel.bind(this));
@@ -249,12 +300,15 @@ class HeadPanel {
   }
 
   nextPanel() {
-    this._image.mainPass.baseTex = this._answerTexture[currentRound];
+    this.applyRoundTexture();
     this.anims.fade.GoTo(1);
   }
 
-  resetPanelTexture() {
-    this._image.mainPass.baseTex = this._answerTexture[0];
+  applyRoundTexture() {
+    const texture = getPairTexture(this._isLeft, currentRound);
+    if (texture) {
+      this._image.mainPass.baseTex = texture;
+    }
   }
 
   selected() {
@@ -330,7 +384,6 @@ function Instantiation() {
     script.flareLeft,
     true,
     targetRotationQuat_Left,
-    script.answerLeftTexture,
     script.particlesLeft,
   );
 
@@ -340,7 +393,6 @@ function Instantiation() {
     script.flareRight,
     false,
     targetRotationQuat_Right,
-    script.answerRightTexture,
     script.particlesRight,
   );
 }

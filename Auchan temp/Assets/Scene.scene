@@ -6,6 +6,7 @@
     - !<own> e68e3e55-7cef-4ccf-8b4f-23700ab17a80
     - !<own> b8b57e1a-5043-47f0-9fbf-1d4a89d24599
     - !<own> b34df1a6-3010-4a98-b60a-cd35ebe0de12
+    - !<own> 5382393b-1e74-49bd-a5cb-7e2206637cb9
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -37,6 +38,21 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/02705b10-0e11-4997-9ddf-c0cc27da034f>
+  PrefabRemaps:
+    []
+  Name: CounterManager
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4112cad2-e963-43b1-ae74-9bd9120823aa
 - !<ScriptComponent/062c37bb-493e-45e0-849b-8d22ebff185b>
   PrefabRemaps:
     []
@@ -178,6 +194,21 @@
     - {x: 0.662180, y: 0.029672}
     - {x: 0.797056, y: 0.072717}
     - {x: 0.951792, y: 0.171655}
+- !<SceneObject/0bd62030-a133-43e4-9ebb-432e5b3ded0a>
+  PrefabRemaps:
+    []
+  Name: 2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.690000, y: 12.690000, z: 12.690000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 831222ea-ec87-480b-97b2-dd3ead90d207
 - !<SceneObject/0beefc07-8459-4d9a-b70e-46c8ce02bfbd>
   PrefabRemaps:
     []
@@ -208,21 +239,21 @@
     []
   Components:
     - !<own> ab9854f4-2659-4189-81f4-2822c67a3651
-- !<SceneObject/0e156ee9-b29c-4333-99a0-e4d58d2008fa>
+- !<SceneObject/0ee3242f-5cd3-44fd-be15-ff7ba6830717>
   PrefabRemaps:
     []
-  Name: BackgroundManager
-  Enabled: false
+  Name: Floating_3
+  Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Position: {x: 1.342128, y: 37.294041, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -20.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    []
+    - !<own> 772741cd-b025-4ab2-903c-13549e6e862e
   Components:
-    - !<own> 645bac42-d036-43ee-90b0-8e255ef7affd
+    []
 - !<SceneObject/10a4b6d9-a0ac-461a-8778-8e2985d18fd5>
   PrefabRemaps:
     []
@@ -276,6 +307,21 @@
   RotationAngle: 0
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/132c3950-005b-4aab-8d82-ce4bd2898551>
+  PrefabRemaps:
+    []
+  Name: Floating_8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.630000, y: 9.630000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -12.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d98295bf-63c9-4a69-bc20-d5b82c580795
+  Components:
+    []
 - !<SceneObject/13bbafc0-3995-4cf0-a43a-f951ad4554a9>
   PrefabRemaps:
     []
@@ -289,8 +335,10 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> 44f6d660-329a-4535-a647-3f2f6e1efd5f
+    - !<own> 14672579-78ae-4686-8eff-9abe18448874
     - !<own> 649b0335-dfcf-4634-ae40-8a7a1c2a5b39
     - !<own> b0fb430c-0490-4908-a17f-241bc853eca4
+    - !<own> 6f36a33c-24e5-4fa4-985a-310bf2ce9a9f
   Components:
     - !<own> c68ea811-b87c-48f2-a8aa-842b5812cb08
 - !<SceneObject/140fca58-9e6f-4007-8400-f7476e6ac648>
@@ -308,6 +356,32 @@
     []
   Components:
     - !<own> a95c4842-015c-4837-bbe1-2ef2fec22053
+- !<SceneObject/14672579-78ae-4686-8eff-9abe18448874>
+  PrefabRemaps:
+    []
+  Name: OutroFloating
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 323a2c96-0880-4f5b-aa7b-efde1c7ee224
+    - !<own> d3b3dbbe-3908-48f5-bd73-8d44d9383e4d
+    - !<own> 0ee3242f-5cd3-44fd-be15-ff7ba6830717
+    - !<own> 7ad49023-d497-4880-aea9-edfd34d0fb7a
+    - !<own> 59ca7024-9769-40c6-aece-30b63f84d537
+    - !<own> 45e5d003-fd9e-4a31-b6d0-fea0a6c1cdb9
+    - !<own> 9b640d54-e21a-499a-a3ca-a37b6b62c2c0
+    - !<own> 132c3950-005b-4aab-8d82-ce4bd2898551
+    - !<own> 9e0d52eb-231f-406b-a666-bf8db4df5fa7
+    - !<own> f0dadb2a-74c2-45ae-8c36-22b82b787993
+    - !<own> 463a2a59-6991-4fa1-8372-b7b8882877f0
+    - !<own> ed332507-82aa-47d3-a048-25a48a581c6b
+  Components:
+    []
 - !<ScriptComponent/17eb048a-99cb-45e5-8a22-674c62db362c>
   PrefabRemaps:
     []
@@ -322,7 +396,7 @@
     "":
       subScenes: !<reference.ScriptComponent[]>
         - !<reference> b727825c-3c16-4d31-85cb-12dd488a503a
-        - !<reference> 25abda9b-14b9-4780-9936-194bf78a9aec
+        - !<reference> 96e385de-6659-426e-8932-f417b078c912
   ScriptTypes:
     "":
       {}
@@ -373,7 +447,7 @@
   Children:
     - !<own> f0788608-2f16-4c12-8dd8-03975ba6f705
     - !<own> 30c85f75-05af-4565-8420-bcafa5220895
-    - !<own> 422626fb-ffad-4673-a93e-2bde1a5b9997
+    - !<own> fbe3c432-f340-4205-a4c0-a8b62af21147
   Components:
     - !<own> 87ab69cb-f2cb-441e-9af5-adb743d282ef
 - !<ScreenTransform/1a061741-8312-4406-819c-c97a4b828e1a>
@@ -467,21 +541,6 @@
     []
   Components:
     - !<own> 1c7d0a35-8ccd-4178-ab3a-5f633ca98811
-- !<SceneObject/234a76c0-f5fc-4182-9d47-08eb0b2c08dd>
-  PrefabRemaps:
-    []
-  Name: backgroundManagerV02
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 25abda9b-14b9-4780-9936-194bf78a9aec
 - !<SceneObject/23583158-4767-42f4-8440-927b8cad0b4b>
   PrefabRemaps:
     []
@@ -542,39 +601,7 @@
     []
   Components:
     - !<own> 7c2aad66-a471-4a96-97c9-be9f3540c013
-- !<ScriptComponent/25abda9b-14b9-4780-9936-194bf78a9aec>
-  PrefabRemaps:
-    []
-  Name: BackgroundManagerV02
-  Enabled: true
-  ScriptAsset: !<reference> 4ba72680-5c3f-44cc-8867-9905c5e478d1
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      parent: !<reference.SceneObject> cca0ba0e-01a3-4d72-b4c9-ee43a78f736f
-      matBackgroundV02: !<reference.Material> 048f172e-ea4b-430a-8abb-bd5958caf688
-  ScriptTypes:
-    "":
-      {}
-- !<SceneObject/25c7a315-ae06-4ee2-9d75-1d879c4f9c63>
-  PrefabRemaps:
-    []
-  Name: Intro
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 84d214aa-be0a-4b3c-8d96-039504637488
-- !<Image/2928898a-e074-4dda-830c-dab16da5aed4>
+- !<Image/286b963f-f2ee-41fd-a964-7a4cf39c45cb>
   PrefabRemaps:
     []
   Name: Image
@@ -587,12 +614,97 @@
   ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
   ShadowDensity: 1.000000
   Materials:
-    - !<reference> 3f7b06fc-2ad5-414e-ad34-9ec80391bba9
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
   FlipX: false
   FlipY: false
   RotationAngle: 0
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<Text/293f69de-d98c-4f09-b612-df75017101a3>
+  PrefabRemaps:
+    []
+  Name: Text
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Text: 1/4
+  Editable: false
+  ShowEditingPreview: true
+  TouchHandler: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableRichText: false
+  SizeToFit: false
+  FontSize: 48.000000
+  FontSource: !<reference> 00000000-0000-0000-0000-000000000000
+  FontWeight: 400
+  Italic: false
+  LayoutRect:
+    left: -7.500000
+    bottom: -2.250000
+    right: 7.500000
+    top: 2.250000
+  DebugRenderLayoutRect: false
+  OverflowVertical: Overflow
+  OverflowHorizontal: Overflow
+  Fill: !<TextFill>
+    Mode: Solid
+    Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    Texture: !<reference> 00000000-0000-0000-0000-000000000000
+    ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    TileCount: 5.000000
+    TileZone: Rect
+    TextureStretch: FitWidth
+  BlendMode: PremultipliedAlpha
+  Outline: !<OutlineSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    Size: 0.250000
+  Dropshadow: !<DropshadowSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    OffsetX: 0.250000
+    OffsetY: 0.250000
+  Background: !<BackgroundSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    Margins:
+      left: 0.000000
+      bottom: 0.000000
+      right: 0.000000
+      top: 0.000000
+    CornerRadius: 0.000000
+  AdvancedLayout: !<TextAdvancedLayout>
+    ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+    LetterSpacing: 0.000000
+    LineSpacing: 1.000000
+    CapitalizationOverride: None
+  DepthTest: false
+  TwoSided: false
 - !<ScreenTransform/2c4d5ebf-892b-422a-96b7-e41e27087891>
   PrefabRemaps:
     []
@@ -627,40 +739,6 @@
     bottom: -1.500000
     right: 0.843750
     top: 1.500000
-- !<ScreenTransform/2ddeee8a-ea9b-4870-adcd-288d2b94bd9a>
-  PrefabRemaps:
-    []
-  Name: Screen Transform
-  Enabled: true
-  IsAdvanced: false
-  Constraints:
-    pinToLeft: false
-    pinToTop: false
-    pinToRight: false
-    pinToBottom: false
-    fixedWidth: true
-    fixedHeight: true
-    deactivatedFixedSprite: false
-    deactivatedFixedPivot: false
-  Pivot: {x: 0.000000, y: 0.000000}
-  Transform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  RawMode: true
-  ForceBasic: true
-  EnableDebugRender: false
-  Anchor:
-    left: 0.000000
-    bottom: 0.000000
-    right: 0.000000
-    top: 0.000000
-  Offset:
-    left: -5.625000
-    bottom: -10.000000
-    right: 5.625000
-    top: 10.000000
 - !<AudioComponent/2e3d9a7d-2615-4fd8-a9c6-d8076d0a568f>
   PrefabRemaps:
     []
@@ -678,29 +756,10 @@
   MaxDistance: 100.000000
   EnableDirectivityEffect: false
   EnablePositionEffect: false
-- !<Image/2ec4468c-14ec-4a92-b69d-e0501b136c49>
-  PrefabRemaps:
-    []
-  Name: Image
-  Enabled: true
-  RenderOrder: 0
-  StretchMode: Fit
-  VerticalAlignment: Center
-  HorizontalAlignment: Center
-  MeshShadowMode: None
-  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-  ShadowDensity: 1.000000
-  Materials:
-    - !<reference> e2d08fd0-5386-4b38-ba11-f79a7ba20bd3
-  FlipX: false
-  FlipY: false
-  RotationAngle: 0
-  Pivot: {x: 0.000000, y: 0.000000}
-  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/30c85f75-05af-4565-8420-bcafa5220895>
   PrefabRemaps:
     []
-  Name: WHAT_MEAN
+  Name: "SUR QUEL PRODUIT ?"
   Enabled: true
   Layers: 1048576
   LocalTransform: !<TransformEntity>
@@ -743,6 +802,21 @@
     []
   Components:
     - !<own> dea80872-30ca-4607-96f6-b0611ec5ab3d
+- !<SceneObject/323a2c96-0880-4f5b-aa7b-efde1c7ee224>
+  PrefabRemaps:
+    []
+  Name: Floating_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -21.020000, y: 24.200001, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 12.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b44facfc-805c-47bc-a401-7f6e97a869cd
+  Components:
+    []
 - !<ScreenTransform/32a85062-758f-473f-aa92-c9553e895366>
   PrefabRemaps:
     []
@@ -825,10 +899,25 @@
       subScenes: !<reference.ScriptComponent[]>
         - !<reference> 8aad95df-62c0-417a-9427-7878df1007fa
         - !<reference> b3383db3-e137-4921-b62d-d5f2e8abffea
-        - !<reference> 25abda9b-14b9-4780-9936-194bf78a9aec
+        - !<reference> 4112cad2-e963-43b1-ae74-9bd9120823aa
   ScriptTypes:
     "":
       {}
+- !<SceneObject/3a4c8c57-8949-49c4-80a0-1ae1e7cac4ff>
+  PrefabRemaps:
+    []
+  Name: 9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 13.630000, y: 13.630000, z: 13.630000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c1f925e9-f4b7-4ffd-a8ff-d78ca1b22f3d
 - !<SceneObject/3f940e06-debb-48fd-8850-0de744b708f4>
   PrefabRemaps:
     []
@@ -844,38 +933,60 @@
     []
   Components:
     - !<own> 54775518-1436-4b94-8672-bf93c0cf3682
-- !<SceneObject/3f9c161a-9ef6-420d-879c-1813443f6b43>
+- !<Head/3fde40c6-f120-4fd0-9738-6e8b3c297737>
   PrefabRemaps:
     []
-  Name: Question
+  Name: Head Binding
   Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 21.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 20.000000, y: 20.000000, z: 20.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 2928898a-e074-4dda-830c-dab16da5aed4
-- !<SceneObject/422626fb-ffad-4673-a93e-2bde1a5b9997>
+  AttachmentPointType: HeadCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+  TrackingScope: !<reference> 00000000-0000-0000-0000-000000000000
+- !<Image/4082fe98-e1e3-43a5-bc29-615c4ff0fec2>
   PrefabRemaps:
     []
-  Name: BUTTON_INTRO
+  Name: Image
   Enabled: true
-  Layers: 1048576
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/4112cad2-e963-43b1-ae74-9bd9120823aa>
+  PrefabRemaps:
     []
-  Components:
-    - !<own> 7bbb093a-218d-4ab6-8b5b-8429bd101750
-    - !<own> 2ec4468c-14ec-4a92-b69d-e0501b136c49
-    - !<own> 98c48aa1-1d41-48f7-b62a-75dcc9cf8f15
+  Name: CounterManager
+  Enabled: true
+  ScriptAsset: !<reference> 6ea9c7af-92c8-4c11-a9f4-6772471a334c
+  ScriptInputsDefault:
+    showTotal: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      parent: !<reference.SceneObject> a08d1165-a7ed-4964-90b4-088122110f09
+      scoreText: !<reference.Text> 293f69de-d98c-4f09-b612-df75017101a3
+      showTotal: true
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/42563a28-1917-427c-8f2e-7c8090d7ee6a>
   PrefabRemaps:
     []
@@ -936,6 +1047,36 @@
     HasSegmentScaleCompensation: false
   Children:
     []
+  Components:
+    []
+- !<SceneObject/45e5d003-fd9e-4a31-b6d0-fea0a6c1cdb9>
+  PrefabRemaps:
+    []
+  Name: Floating_6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 17.510000, y: 20.580000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 10.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4afbfdb9-5547-4c8f-9ba0-87911b6608ba
+  Components:
+    []
+- !<SceneObject/463a2a59-6991-4fa1-8372-b7b8882877f0>
+  PrefabRemaps:
+    []
+  Name: Floating_11
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.180000, y: -10.290000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 15.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9a49c2ff-3aa1-46e5-8874-fea975638316
   Components:
     []
 - !<ScreenRegionComponent/4784c38f-5b44-4d54-8b2e-042e3d969c02>
@@ -1011,6 +1152,21 @@
     []
   Components:
     - !<own> fba4f4f2-4756-4737-bbee-272aa52fd86b
+- !<SceneObject/4afbfdb9-5547-4c8f-9ba0-87911b6608ba>
+  PrefabRemaps:
+    []
+  Name: 6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 13.860000, y: 13.860000, z: 13.860000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f7832bd7-1e85-4ad5-bff7-f33f7ee16885
 - !<SceneObject/4cd7f418-5027-4521-8ec8-c496e97932a7>
   PrefabRemaps:
     []
@@ -1027,6 +1183,25 @@
     - !<own> 1c8d691c-f01b-454d-9d6f-f042af94f3d7
   Components:
     - !<own> 6823a54f-7ff9-4cff-82e2-c0b5eb0778ad
+- !<Image/4e45d146-bc6e-4358-8ade-1fcade59a4a9>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/511e4dde-b361-4f8c-83e6-04ebf720c706>
   PrefabRemaps:
     []
@@ -1039,7 +1214,6 @@
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    - !<own> 25c7a315-ae06-4ee2-9d75-1d879c4f9c63
     - !<own> 65e50424-b1f2-4f41-abb9-3155725877d7
     - !<own> 23583158-4767-42f4-8440-927b8cad0b4b
     - !<own> dd3e21b9-20c4-4a64-be9b-3fc155043a98
@@ -1113,6 +1287,21 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
+- !<SceneObject/5382393b-1e74-49bd-a5cb-7e2206637cb9>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f22bb0f1-2f7f-4c09-99cb-ea080ce5dfb0
 - !<ScriptComponent/54775518-1436-4b94-8672-bf93c0cf3682>
   PrefabRemaps:
     []
@@ -1160,19 +1349,53 @@
   MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
-- !<SceneObject/5a2afa23-13cd-4719-81e7-9f041c4af762>
+- !<ScreenTransform/583186dd-23e9-4af5-bb69-99bdaa9f115f>
   PrefabRemaps:
     []
-  Name: Question_Container
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -1.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  EnableDebugRender: false
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<SceneObject/59ca7024-9769-40c6-aece-30b63f84d537>
+  PrefabRemaps:
+    []
+  Name: Floating_5
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -2.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Position: {x: 12.550000, y: 31.620001, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -15.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    - !<own> 3f9c161a-9ef6-420d-879c-1813443f6b43
+    - !<own> 85d5b67e-ee96-4600-a742-92a438ce5e49
   Components:
     []
 - !<SceneObject/5b6e4c9c-998e-4bff-991a-a50a307c030e>
@@ -1190,6 +1413,25 @@
     - !<own> 6cb905af-ecd7-4687-90d4-72c5303c3ac0
   Components:
     []
+- !<Image/5ba00f82-83d9-4edd-a389-4f4797c17e3f>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<ScreenTransform/5e12268d-1a93-41d0-a54d-f4e7ba17fed0>
   PrefabRemaps:
     []
@@ -1275,6 +1517,25 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
+- !<Image/6174aaaf-c514-43d0-b476-fdae735d1b03>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/6185d9dd-0c03-4e7e-a701-8ff259e43ced>
   PrefabRemaps:
     []
@@ -1325,6 +1586,22 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
+- !<SceneObject/626471b1-47e6-4ab3-a7b4-5a0c3a9a884a>
+  PrefabRemaps:
+    []
+  Name: Background
+  Enabled: true
+  Layers: 4
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 832e8c96-9edb-4fcf-9e6f-71a1868d373e
+    - !<own> 7edcac2c-62b8-49e4-b3c5-774f46dd313b
 - !<SceneObject/626bcd8f-9cd0-4023-8ff0-091a9722ece3>
   PrefabRemaps:
     []
@@ -1340,30 +1617,21 @@
     []
   Components:
     - !<own> 33798c28-b902-4290-a760-13b21852e5a7
-- !<ScriptComponent/645bac42-d036-43ee-90b0-8e255ef7affd>
+- !<SceneObject/6376226c-f167-44d9-aa6d-2669b9ccc070>
   PrefabRemaps:
     []
-  Name: BackgroundManager
+  Name: 7
   Enabled: true
-  ScriptAsset: !<reference> 3cb50255-cd71-4d15-838d-501e688c44a3
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      parent: !<reference.SceneObject> cca0ba0e-01a3-4d72-b4c9-ee43a78f736f
-      matBackground: !<reference.Material> 8081d246-5fdb-4f00-9221-7c5a1f8713e6
-      textureBackground: !<reference.Texture[]>
-        - !<reference> f26c31ed-80ff-4f81-bd68-3d52a999b6b4
-        - !<reference> c1d0020c-9586-4acf-a474-00bb0ddc0549
-        - !<reference> eca1145c-83f0-425f-a3c0-14df72ad57e5
-        - !<reference> 39845eaf-0e4a-4a4a-9aa7-0c712d309e81
-        - !<reference> 28560738-5e91-498b-bca5-1d8088a4bfb8
-        - !<reference> 5b8e4042-abc4-48be-9abb-e251eca21b32
-  ScriptTypes:
-    "":
-      {}
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 10.810000, y: 10.810000, z: 10.810000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4082fe98-e1e3-43a5-bc29-615c4ff0fec2
 - !<SceneObject/649b0335-dfcf-4634-ae40-8a7a1c2a5b39>
   PrefabRemaps:
     []
@@ -1505,6 +1773,21 @@
     []
   Components:
     - !<own> b3383db3-e137-4921-b62d-d5f2e8abffea
+- !<SceneObject/6f36a33c-24e5-4fa4-985a-310bf2ce9a9f>
+  PrefabRemaps:
+    []
+  Name: Outro Head Binding
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3fde40c6-f120-4fd0-9738-6e8b3c297737
 - !<SceneObject/6f646f69-8d36-4a6e-8f0e-73b8eb7c2b83>
   PrefabRemaps:
     []
@@ -1563,6 +1846,7 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> 9f17dfdc-3ed0-4f1e-9c81-2f52023ac3f3
+    - !<own> a08d1165-a7ed-4964-90b4-088122110f09
     - !<own> cfa0e214-cf3f-4b4e-9a5a-f63dde55b087
     - !<own> 19b1001c-19ff-45da-a405-9eb15bf2a8f7
     - !<own> 31628936-ea31-4c60-8616-d41aaba5ee20
@@ -1615,6 +1899,21 @@
     - !<own> 9578ee67-74f7-4615-944b-9c00c5f56f95
   Components:
     []
+- !<SceneObject/772741cd-b025-4ab2-903c-13549e6e862e>
+  PrefabRemaps:
+    []
+  Name: 3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 13.160000, y: 13.160000, z: 13.160000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ea4d0e25-f060-44be-a929-77de925a6306
 - !<ScriptComponent/7841afd7-b0dc-485e-bcd1-2b70297cc65e>
   PrefabRemaps:
     []
@@ -1635,6 +1934,25 @@
   ScriptTypes:
     "":
       {}
+- !<Image/78fb4d7a-5f7f-40f2-8bac-4b85c3951c21>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<ScreenTransform/793adf31-6109-4603-a09e-3a0f89c716a8>
   PrefabRemaps:
     []
@@ -1669,6 +1987,21 @@
     bottom: -10.000000
     right: 3.625000
     top: 10.000000
+- !<SceneObject/7ad49023-d497-4880-aea9-edfd34d0fb7a>
+  PrefabRemaps:
+    []
+  Name: Floating_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -11.143932, y: 42.874260, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 8.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a4fc6de7-8e18-47d1-96ab-caf62571e0f1
+  Components:
+    []
 - !<ScreenTransform/7b2ec159-05fc-4c7d-b962-33c2f11e78e1>
   PrefabRemaps:
     []
@@ -1695,48 +2028,29 @@
   EnableDebugRender: false
   Anchor:
     left: 0.000000
-    bottom: -0.300000
+    bottom: -0.200000
     right: 0.000000
-    top: -0.300000
+    top: -0.200000
   Offset:
     left: -3.000000
     bottom: -10.000000
     right: 3.000000
     top: 10.000000
-- !<ScreenTransform/7bbb093a-218d-4ab6-8b5b-8429bd101750>
+- !<SceneObject/7bfad293-2a6f-4b8c-a7e5-7ad44965678f>
   PrefabRemaps:
     []
-  Name: Screen Transform
+  Name: 12
   Enabled: true
-  IsAdvanced: false
-  Constraints:
-    pinToLeft: false
-    pinToTop: false
-    pinToRight: false
-    pinToBottom: false
-    fixedWidth: true
-    fixedHeight: true
-    deactivatedFixedSprite: false
-    deactivatedFixedPivot: false
-  Pivot: {x: 0.000000, y: 0.000000}
-  Transform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  RawMode: true
-  ForceBasic: true
-  EnableDebugRender: false
-  Anchor:
-    left: 0.000000
-    bottom: -0.500000
-    right: 0.000000
-    top: -0.500000
-  Offset:
-    left: -2.000000
-    bottom: -10.000000
-    right: 2.000000
-    top: 10.000000
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 13.160000, y: 13.160000, z: 13.160000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c054aeb3-6fd2-4e86-bfa0-44cc566608e0
 - !<LightSource/7c2aad66-a471-4a96-97c9-be9f3540c013>
   PrefabRemaps:
     []
@@ -1776,6 +2090,25 @@
   Enabled: true
   ScreenRegionType: FullFrame
   ResizeWithKeyboard: false
+- !<Image/7edcac2c-62b8-49e4-b3c5-774f46dd313b>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dde6f04-a82d-4897-9c71-df175e2d81da
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<Image/81be61e0-694d-456a-b2c8-f83a68ef620a>
   PrefabRemaps:
     []
@@ -1818,6 +2151,59 @@
     - !<own> 626bcd8f-9cd0-4023-8ff0-091a9722ece3
   Components:
     []
+- !<Image/831222ea-ec87-480b-97b2-dd3ead90d207>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScreenTransform/832e8c96-9edb-4fcf-9e6f-71a1868d373e>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  EnableDebugRender: false
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
 - !<ScreenTransform/84729349-ed7f-4cdb-af55-8e450ce8baf1>
   PrefabRemaps:
     []
@@ -1852,43 +2238,21 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
-- !<Image/84c8fcec-ad5c-47dd-a46a-a19fe889e98d>
+- !<SceneObject/85d5b67e-ee96-4600-a742-92a438ce5e49>
   PrefabRemaps:
     []
-  Name: Image
+  Name: 5
   Enabled: true
-  RenderOrder: 0
-  StretchMode: Fit
-  VerticalAlignment: Center
-  HorizontalAlignment: Center
-  MeshShadowMode: None
-  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-  ShadowDensity: 1.000000
-  Materials:
-    - !<reference> b883d213-bced-48d2-b066-74378db53e06
-  FlipX: false
-  FlipY: false
-  RotationAngle: 0
-  Pivot: {x: 0.000000, y: 0.000000}
-  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
-- !<ScriptComponent/84d214aa-be0a-4b3c-8d96-039504637488>
-  PrefabRemaps:
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 11.280000, y: 11.280000, z: 11.280000}
+    HasSegmentScaleCompensation: false
+  Children:
     []
-  Name: Scene
-  Enabled: true
-  ScriptAsset: !<reference> 89ec4377-08cb-4c9a-85f2-3d3964c7b6f3
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      subScenes: !<reference.ScriptComponent[]>
-        - !<reference> a8bada79-619b-45d4-8723-1f04c6178823
-        - !<reference> 25abda9b-14b9-4780-9936-194bf78a9aec
-  ScriptTypes:
-    "":
-      {}
+  Components:
+    - !<own> 4e45d146-bc6e-4358-8ade-1fcade59a4a9
 - !<Image/865261e2-e5cb-4b17-9180-c350c03a3473>
   PrefabRemaps:
     []
@@ -1946,7 +2310,7 @@
   PrefabRemaps:
     []
   Name: Hint Tap Intro
-  Enabled: true
+  Enabled: false
   Layers: 2
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}
@@ -2110,14 +2474,13 @@
     endOfQuizzDelay: true
     scaleUpAmount: true
     scaleDownAmount: true
+    introFadeDuration: true
+    roundCount: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
     "":
       parent: !<reference.SceneObject> 649b0335-dfcf-4634-ae40-8a7a1c2a5b39
-      quizzMaterials: !<reference.Material[]>
-        - !<reference> 3f7b06fc-2ad5-414e-ad34-9ec80391bba9
-        - !<reference> b883d213-bced-48d2-b066-74378db53e06
       animDuration: 0.500000
       rotationAmount: 0.100000
       betweenRoundDelay: !<float> 1.000000
@@ -2135,24 +2498,30 @@
       answerRight: !<reference.SceneObject> cc61dba0-3edd-4c54-b1a9-fab49b6e2619
       flareRight: !<reference.SceneObject> 72740051-7ea5-466f-a5cf-9347bb86e183
       particlesRight: !<reference.VFXComponent> be86ed3e-e969-4f8c-bc23-db1bfb4df3c3
-      question: !<reference.Texture[]>
-        - !<reference> 497cce04-6f91-42ee-9cff-835fb5a26c88
-        - !<reference> 2526aba4-46bf-47ad-bc6d-f02b88084eed
-        - !<reference> 42f26c00-5d54-4c5c-bc15-94aeca4e6278
-        - !<reference> f95872c0-e7ec-43e9-b238-475788b7b0be
-      answerLeftTexture: !<reference.Texture[]>
-        - !<reference> 8b8ecf61-a508-4ac0-a37b-b4cff66bf8c7
-        - !<reference> 515db670-4277-4f5d-86a3-cb19d24c0693
-        - !<reference> e07f1dcd-acb2-4fc4-88f4-a8556657ff40
-        - !<reference> e3ae7d6b-2bec-4a63-a26a-447d7d20d598
-      answerRightTexture: !<reference.Texture[]>
-        - !<reference> a61f9c62-d996-45b5-8df7-b8cee88e2fd7
-        - !<reference> 0c9d2001-55ea-416c-ac9f-d62efc142320
-        - !<reference> 8d3e7cb5-439b-47a2-bc6f-08ba6d3fb974
-        - !<reference> 7b118274-7785-4168-a768-2b707e0fe1c2
+      introMaterials: !<reference.Material[]>
+        - !<reference> 939f5d73-8fe1-4aaa-8c9b-471d99d9905f
+        - !<reference> 0552e773-6d00-4abf-8c38-67c6d6d08619
+        - !<reference> d6466c49-ac97-4296-b03f-f153c78402df
+      introFadeDuration: 0.500000
+      quizzTextures: !<reference.Texture[]>
+        - !<reference> 0489d7b7-7a93-46d3-a104-98e2f03f3f99
+        - !<reference> 642dfc50-0422-46f6-8ddf-db952c12a0ef
+        - !<reference> a446c2c2-83f7-451d-8664-c3dcfbfc0ae0
+        - !<reference> bc5e6ec9-560a-45cf-967b-4b46f8296f83
+        - !<reference> be3716c2-bb03-4a46-bb9f-cca1a7123f5f
+        - !<reference> 8d8094e6-8055-4fe8-9160-e4a09122b8cc
+        - !<reference> cb7cfbf4-6d39-4a9c-a997-cf3094b3cc31
+        - !<reference> 23eb05bd-24c4-4cc8-8979-ec58ee3f232a
+        - !<reference> 77351164-30c8-4688-8ea9-9f9c6733656e
+        - !<reference> dda8a35b-6073-4686-8da5-4b63e4e3a0de
+        - !<reference> 68813d11-f575-4f5c-8a14-25d94c2d045e
+        - !<reference> 374019b0-7c02-44b5-b244-396e1310542c
+        - !<reference> 2667cfde-3522-4061-b24e-c3150f8cb152
+        - !<reference> 050859d2-1503-4c17-b95e-afd69f5ed8e7
+        - !<reference> 4645051e-e483-4464-80b9-d4f00845eb3d
+        - !<reference> 3b688530-dd49-45af-b945-b9a3f466a32a
+      roundCount: 4
       answerSelect: !<reference.AudioComponent> deca4df8-5c69-468c-a887-2322c98dd9c9
-      questionPop: !<reference.AudioComponent> c27fa6f1-87ba-433c-89c8-f4c1d9e7f3e1
-      tiltHint: !<reference.SceneObject> f9f07aaa-44a5-42aa-a4dc-83e1d3a05163
   ScriptTypes:
     "":
       {}
@@ -2250,6 +2619,40 @@
     - !<own> de3df20e-c407-4563-8285-166084f643f7
   Components:
     - !<own> 5809f184-3c0f-46fe-a594-2687db445460
+- !<ScreenTransform/95498d43-5305-4570-b56f-50661753b356>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: true
+    fixedHeight: true
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  EnableDebugRender: false
+  Anchor:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+  Offset:
+    left: -1.000000
+    bottom: -1.500000
+    right: 1.000000
+    top: 1.500000
 - !<SceneObject/956d31a3-8249-42cc-bfe8-1bd2b9d84030>
   PrefabRemaps:
     []
@@ -2317,6 +2720,59 @@
   RotationAngle: 0
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/96e385de-6659-426e-8932-f417b078c912>
+  PrefabRemaps:
+    []
+  Name: FloatingElements
+  Enabled: true
+  ScriptAsset: !<reference> f6344a97-fc1a-43de-9ba4-1d25d3b761f9
+  ScriptInputsDefault:
+    floatRotation: true
+    floatDuration: true
+    fadeDuration: true
+    headFollow: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      parent: !<reference.SceneObject> 14672579-78ae-4686-8eff-9abe18448874
+      floatingElementsParent: !<reference.SceneObject[]>
+        - !<reference> 323a2c96-0880-4f5b-aa7b-efde1c7ee224
+        - !<reference> d3b3dbbe-3908-48f5-bd73-8d44d9383e4d
+        - !<reference> 0ee3242f-5cd3-44fd-be15-ff7ba6830717
+        - !<reference> 7ad49023-d497-4880-aea9-edfd34d0fb7a
+        - !<reference> 59ca7024-9769-40c6-aece-30b63f84d537
+        - !<reference> 45e5d003-fd9e-4a31-b6d0-fea0a6c1cdb9
+        - !<reference> 9b640d54-e21a-499a-a3ca-a37b6b62c2c0
+        - !<reference> 132c3950-005b-4aab-8d82-ce4bd2898551
+        - !<reference> 9e0d52eb-231f-406b-a666-bf8db4df5fa7
+        - !<reference> f0dadb2a-74c2-45ae-8c36-22b82b787993
+        - !<reference> 463a2a59-6991-4fa1-8372-b7b8882877f0
+        - !<reference> ed332507-82aa-47d3-a048-25a48a581c6b
+      floatingCount: 8
+      floatingTextures: !<reference.Texture[]>
+        - !<reference> 0489d7b7-7a93-46d3-a104-98e2f03f3f99
+        - !<reference> 642dfc50-0422-46f6-8ddf-db952c12a0ef
+        - !<reference> a446c2c2-83f7-451d-8664-c3dcfbfc0ae0
+        - !<reference> bc5e6ec9-560a-45cf-967b-4b46f8296f83
+        - !<reference> be3716c2-bb03-4a46-bb9f-cca1a7123f5f
+        - !<reference> 8d8094e6-8055-4fe8-9160-e4a09122b8cc
+        - !<reference> cb7cfbf4-6d39-4a9c-a997-cf3094b3cc31
+        - !<reference> 23eb05bd-24c4-4cc8-8979-ec58ee3f232a
+        - !<reference> 77351164-30c8-4688-8ea9-9f9c6733656e
+        - !<reference> dda8a35b-6073-4686-8da5-4b63e4e3a0de
+        - !<reference> 68813d11-f575-4f5c-8a14-25d94c2d045e
+        - !<reference> 374019b0-7c02-44b5-b244-396e1310542c
+      floatDistance: 1.200000
+      floatRotation: !<float> 3.000000
+      floatDuration: !<float> 2.000000
+      fadeDuration: !<float> 1.000000
+      headCenter: !<reference.SceneObject> 6f36a33c-24e5-4fa4-985a-310bf2ce9a9f
+      headFollow: !<float> 1.000000
+      headLerpSpeed: !<float> 1.000000
+  ScriptTypes:
+    "":
+      {}
 - !<ScreenTransform/97815a4f-ba40-4133-8d4d-978af585808c>
   PrefabRemaps:
     []
@@ -2373,16 +2829,21 @@
   ScriptTypes:
     "":
       {}
-- !<InteractionComponent/98c48aa1-1d41-48f7-b62a-75dcc9cf8f15>
+- !<SceneObject/9a49c2ff-3aa1-46e5-8874-fea975638316>
   PrefabRemaps:
     []
-  Name: Interaction
+  Name: 11
   Enabled: true
-  Camera: !<reference> 5809f184-3c0f-46fe-a594-2687db445460
-  MinimumTouchSize: 0.000000
-  DepthFilter: true
-  MeshVisuals:
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 11.750000, y: 11.750000, z: 11.750000}
+    HasSegmentScaleCompensation: false
+  Children:
     []
+  Components:
+    - !<own> 6174aaaf-c514-43d0-b476-fdae735d1b03
 - !<ScreenTransform/9a5ff9d6-957e-413e-9e65-6b93c4c750b5>
   PrefabRemaps:
     []
@@ -2417,6 +2878,21 @@
     bottom: -10.000000
     right: 3.625000
     top: 10.000000
+- !<SceneObject/9b640d54-e21a-499a-a3ca-a37b6b62c2c0>
+  PrefabRemaps:
+    []
+  Name: Floating_7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.630000, y: 14.800000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 5.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6376226c-f167-44d9-aa6d-2669b9ccc070
+  Components:
+    []
 - !<Image/9b7dc483-fb39-4a6d-8056-44687a9c63ff>
   PrefabRemaps:
     []
@@ -2451,6 +2927,21 @@
     []
   Components:
     - !<own> 33d0bb35-c046-41c8-8f40-d8f21156b1ac
+- !<SceneObject/9e0d52eb-231f-406b-a666-bf8db4df5fa7>
+  PrefabRemaps:
+    []
+  Name: Floating_9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -18.049999, y: 0.660000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 5.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3a4c8c57-8949-49c4-80a0-1ae1e7cac4ff
+  Components:
+    []
 - !<SceneObject/9e57c442-57dc-4138-afe0-f8ce974480a7>
   PrefabRemaps:
     []
@@ -2497,6 +2988,40 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/a08d1165-a7ed-4964-90b4-088122110f09>
+  PrefabRemaps:
+    []
+  Name: Score
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -1.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cf37ef19-4fdb-4148-ac14-76240a66c3a0
+  Components:
+    - !<own> 583186dd-23e9-4af5-bb69-99bdaa9f115f
+- !<Image/a0ce28d3-60ad-419c-a61f-574ed02a9e98>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d6466c49-ac97-4296-b03f-f153c78402df
+  FlipX: true
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/a42bdcd2-e027-4a2b-9b93-176d917b1845>
   PrefabRemaps:
     []
@@ -2512,6 +3037,21 @@
     []
   Components:
     - !<own> c27fa6f1-87ba-433c-89c8-f4c1d9e7f3e1
+- !<SceneObject/a4fc6de7-8e18-47d1-96ab-caf62571e0f1>
+  PrefabRemaps:
+    []
+  Name: 4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 11.280000, y: 11.280000, z: 11.280000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5ba00f82-83d9-4edd-a389-4f4797c17e3f
 - !<SceneObject/a7208214-830f-4d95-a622-2ef13d42c2ef>
   PrefabRemaps:
     []
@@ -2597,28 +3137,6 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
-- !<ScriptComponent/a8bada79-619b-45d4-8723-1f04c6178823>
-  PrefabRemaps:
-    []
-  Name: Intro
-  Enabled: true
-  ScriptAsset: !<reference> 0ebee4a0-c92b-404b-acfd-4fd0ff384819
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      parent: !<reference.SceneObject> 19b1001c-19ff-45da-a405-9eb15bf2a8f7
-      introButton: !<reference.SceneObject> 422626fb-ffad-4673-a93e-2bde1a5b9997
-      introMaterials: !<reference.Material[]>
-        - !<reference> e2d08fd0-5386-4b38-ba11-f79a7ba20bd3
-        - !<reference> 05ef8baa-001e-45d9-9967-0f92ded3c33f
-        - !<reference> 0552e773-6d00-4abf-8c38-67c6d6d08619
-        - !<reference> 939f5d73-8fe1-4aaa-8c9b-471d99d9905f
-  ScriptTypes:
-    "":
-      {}
 - !<ScriptComponent/a95c4842-015c-4837-bbe1-2ef2fec22053>
   PrefabRemaps:
     []
@@ -2748,10 +3266,9 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> fae6cfc1-f01c-4032-81aa-dc41b0a08dd5
-    - !<own> 234a76c0-f5fc-4182-9d47-08eb0b2c08dd
+    - !<own> e9a04f9d-2617-4682-a67e-06c32c840c38
     - !<own> 6ea5ac28-a6ec-4ce2-8d3a-2acfb62b7ac1
-    - !<own> e717bb39-b481-470b-bec5-147259c44bb2
-    - !<own> 0e156ee9-b29c-4333-99a0-e4d58d2008fa
+    - !<own> 02705b10-0e11-4997-9ddf-c0cc27da034f
     - !<own> 6ca14af0-ffc5-4b31-bc39-b579ebd46b39
     - !<own> 9324b173-20ac-41cc-b4f8-29e5f25f5ece
     - !<own> ce3ccbc7-47b1-4d88-9be1-414e20ffd60a
@@ -2783,9 +3300,9 @@
   EnableDebugRender: false
   Anchor:
     left: 0.000000
-    bottom: 0.700000
+    bottom: -0.400000
     right: 0.000000
-    top: 0.700000
+    top: -0.400000
   Offset:
     left: -4.125000
     bottom: -10.000000
@@ -2806,6 +3323,25 @@
     - !<own> 4347106e-fea3-40a5-81c8-a83e9860de10
   Components:
     []
+- !<Image/b12ec476-25e7-4166-a788-f1b85e939d76>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<ScriptComponent/b3383db3-e137-4921-b62d-d5f2e8abffea>
   PrefabRemaps:
     []
@@ -2841,6 +3377,21 @@
     - !<own> 8df371e8-43ae-41de-9ccf-a9ffb48a9685
   Components:
     []
+- !<SceneObject/b44facfc-805c-47bc-a401-7f6e97a869cd>
+  PrefabRemaps:
+    []
+  Name: 1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 9.400000, y: 9.400000, z: 9.400000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 286b963f-f2ee-41fd-a964-7a4cf39c45cb
 - !<ScreenTransform/b4bd63b6-21cc-4228-9856-a9a873c3dd79>
   PrefabRemaps:
     []
@@ -2909,8 +3460,8 @@
     pinToTop: false
     pinToRight: false
     pinToBottom: false
-    fixedWidth: false
-    fixedHeight: false
+    fixedWidth: true
+    fixedHeight: true
     deactivatedFixedSprite: false
     deactivatedFixedPivot: false
   Pivot: {x: 0.000000, y: 0.000000}
@@ -2923,15 +3474,15 @@
   ForceBasic: true
   EnableDebugRender: false
   Anchor:
-    left: -1.000000
-    bottom: 0.800000
-    right: 1.000000
-    top: 1.000000
-  Offset:
     left: 0.000000
-    bottom: 0.000000
+    bottom: 0.700000
     right: 0.000000
-    top: 0.000000
+    top: 0.700000
+  Offset:
+    left: -3.125000
+    bottom: -1.000000
+    right: 3.125000
+    top: 1.000000
 - !<SceneObject/b8b57e1a-5043-47f0-9fbf-1d4a89d24599>
   PrefabRemaps:
     []
@@ -3096,6 +3647,25 @@
         render_0_0: !<VFXRenderLayerInfo>
           Enabled: false
           RenderLayers: 1
+- !<Image/c054aeb3-6fd2-4e86-bfa0-44cc566608e0>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<ScreenTransform/c0fc22ae-9602-4b62-a864-06355914009d>
   PrefabRemaps:
     []
@@ -3130,6 +3700,25 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
+- !<Image/c1f925e9-f4b7-4ffd-a8ff-d78ca1b22f3d>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<AudioComponent/c27fa6f1-87ba-433c-89c8-f4c1d9e7f3e1>
   PrefabRemaps:
     []
@@ -3258,9 +3847,24 @@
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    - !<own> dfaef051-4a4b-4d79-bbc7-ef76547a9b69
+    - !<own> 626471b1-47e6-4ab3-a7b4-5a0c3a9a884a
   Components:
     - !<own> 86948f42-9255-4c6a-9089-5855473fe276
+- !<SceneObject/cca9080b-07f5-465f-9796-4d32500bc3ad>
+  PrefabRemaps:
+    []
+  Name: 10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 11.040000, y: 11.040000, z: 11.040000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 78fb4d7a-5f7f-40f2-8bac-4b85c3951c21
 - !<ScreenTransform/cd8d800a-1032-4127-b1ff-a903c2879ac1>
   PrefabRemaps:
     []
@@ -3310,6 +3914,21 @@
     []
   Components:
     - !<own> 062c37bb-493e-45e0-849b-8d22ebff185b
+- !<SceneObject/cf37ef19-4fdb-4148-ac14-76240a66c3a0>
+  PrefabRemaps:
+    []
+  Name: Score
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -5.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 293f69de-d98c-4f09-b612-df75017101a3
 - !<SceneObject/cfa0e214-cf3f-4b4e-9a5a-f63dde55b087>
   PrefabRemaps:
     []
@@ -3364,6 +3983,21 @@
   Enabled: true
   ScreenRegionType: FullFrame
   ResizeWithKeyboard: false
+- !<SceneObject/d3b3dbbe-3908-48f5-bd73-8d44d9383e4d>
+  PrefabRemaps:
+    []
+  Name: Floating_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -12.370000, y: 30.629999, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 15.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0bd62030-a133-43e4-9ebb-432e5b3ded0a
+  Components:
+    []
 - !<SceneObject/d4646560-1eab-426a-993d-7abadff9e68b>
   PrefabRemaps:
     []
@@ -3395,6 +4029,21 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/d98295bf-63c9-4a69-bc20-d5b82c580795>
+  PrefabRemaps:
+    []
+  Name: 8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -125.780838}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.450000, y: 12.450000, z: 12.450000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b12ec476-25e7-4166-a788-f1b85e939d76
 - !<SceneObject/dacaa7fa-cae6-42b0-a773-e50bb579121f>
   PrefabRemaps:
     []
@@ -3460,15 +4109,13 @@
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    - !<own> df389da9-5c04-4f7d-96e0-e243fa0ba242
     - !<own> fd1455e2-b9cd-48b4-a920-44f07a5d8634
-    - !<own> 5a2afa23-13cd-4719-81e7-9f041c4af762
   Components:
     []
 - !<SceneObject/de2ad9b0-835b-45cc-a9a3-5531701126fe>
   PrefabRemaps:
     []
-  Name: READY_FOR
+  Name: OUTRO  TEXT
   Enabled: true
   Layers: 1048576
   LocalTransform: !<TransformEntity>
@@ -3546,21 +4193,6 @@
   MaxDistance: 100.000000
   EnableDirectivityEffect: false
   EnablePositionEffect: false
-- !<SceneObject/df389da9-5c04-4f7d-96e0-e243fa0ba242>
-  PrefabRemaps:
-    []
-  Name: Or
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 15.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 5.000000, y: 5.000000, z: 5.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 84c8fcec-ad5c-47dd-a46a-a19fe889e98d
 - !<Image/df5ae804-5a1a-45c4-8304-15e7da643729>
   PrefabRemaps:
     []
@@ -3580,22 +4212,6 @@
   RotationAngle: 0
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
-- !<SceneObject/dfaef051-4a4b-4d79-bbc7-ef76547a9b69>
-  PrefabRemaps:
-    []
-  Name: Background
-  Enabled: true
-  Layers: 4
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 2ddeee8a-ea9b-4870-adcd-288d2b94bd9a
-    - !<own> f273363a-a7d0-4e61-b7fb-f2d5d027c7cb
 - !<ScriptComponent/dff7a03f-84e5-4ad6-9c4e-da8ba2ddb2be>
   PrefabRemaps:
     []
@@ -3712,21 +4328,6 @@
     - !<own> 13bbafc0-3995-4cf0-a43a-f951ad4554a9
   Components:
     []
-- !<SceneObject/e717bb39-b481-470b-bec5-147259c44bb2>
-  PrefabRemaps:
-    []
-  Name: Intro
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> a8bada79-619b-45d4-8723-1f04c6178823
 - !<SceneObject/e9611291-1759-4188-8786-6727356c6386>
   PrefabRemaps:
     []
@@ -3742,6 +4343,21 @@
     []
   Components:
     - !<own> dff7a03f-84e5-4ad6-9c4e-da8ba2ddb2be
+- !<SceneObject/e9a04f9d-2617-4682-a67e-06c32c840c38>
+  PrefabRemaps:
+    []
+  Name: FloatingElements
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 96e385de-6659-426e-8932-f417b078c912
 - !<ScriptComponent/ea36a1bc-094f-4805-8ab4-6adc8f209c2a>
   PrefabRemaps:
     []
@@ -3759,6 +4375,25 @@
   ScriptTypes:
     "":
       {}
+- !<Image/ea4d0e25-f060-44be-a929-77de925a6306>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<Head/ea9ab094-6d55-45ad-9e6a-b14839a83f8d>
   PrefabRemaps:
     []
@@ -3822,10 +4457,25 @@
   MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/ed332507-82aa-47d3-a048-25a48a581c6b>
+  PrefabRemaps:
+    []
+  Name: Floating_12
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.630000, y: -12.260000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -12.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7bfad293-2a6f-4b8c-a7e5-7ad44965678f
+  Components:
+    []
 - !<SceneObject/f0788608-2f16-4c12-8dd8-03975ba6f705>
   PrefabRemaps:
     []
-  Name: OBJECT_HOLD
+  Name: PENCHE LA TETE
   Enabled: true
   Layers: 1048576
   LocalTransform: !<TransformEntity>
@@ -3838,6 +4488,37 @@
   Components:
     - !<own> 7b2ec159-05fc-4c7d-b962-33c2f11e78e1
     - !<own> e267bc0e-cfc9-4cab-8d43-1006c86d8b97
+- !<SceneObject/f0dadb2a-74c2-45ae-8c36-22b82b787993>
+  PrefabRemaps:
+    []
+  Name: Floating_10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 19.330000, y: -1.970000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 10.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cca9080b-07f5-465f-9796-4d32500bc3ad
+  Components:
+    []
+- !<ScriptComponent/f22bb0f1-2f7f-4c09-99cb-ea080ce5dfb0>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/f24b58c9-bd4b-4847-87d9-4089bbb011c4>
   PrefabRemaps:
     []
@@ -3869,25 +4550,6 @@
   ScriptTypes:
     "":
       {}
-- !<Image/f273363a-a7d0-4e61-b7fb-f2d5d027c7cb>
-  PrefabRemaps:
-    []
-  Name: Image
-  Enabled: true
-  RenderOrder: 0
-  StretchMode: Stretch
-  VerticalAlignment: Center
-  HorizontalAlignment: Center
-  MeshShadowMode: None
-  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-  ShadowDensity: 1.000000
-  Materials:
-    - !<reference> 048f172e-ea4b-430a-8abb-bd5958caf688
-  FlipX: false
-  FlipY: false
-  RotationAngle: 0
-  Pivot: {x: 0.000000, y: 0.000000}
-  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/f2b18d58-9f2b-4667-a571-3ea0fe45a003>
   PrefabRemaps:
     []
@@ -3950,6 +4612,25 @@
   Components:
     - !<own> 876fc649-9d8a-4ba6-ac79-88fcaff579c1
     - !<own> 478f43df-2a17-4a29-bce8-350cf16008b2
+- !<Image/f7832bd7-1e85-4ad5-bff7-f33f7ee16885>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cda3524-0318-49a4-88c6-9d26686888b2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/f8239de5-82da-4735-a5ce-a70f151dea8d>
   PrefabRemaps:
     []
@@ -3984,7 +4665,7 @@
   PrefabRemaps:
     []
   Name: Hint Tilt Head
-  Enabled: true
+  Enabled: false
   Layers: 2
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}
@@ -4064,11 +4745,27 @@
     bottom: 0.000000
     right: 0.000000
     top: 0.000000
+- !<SceneObject/fbe3c432-f340-4205-a4c0-a8b62af21147>
+  PrefabRemaps:
+    []
+  Name: Hint Tilt Head
+  Enabled: true
+  Layers: 2
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 95498d43-5305-4570-b56f-50661753b356
+    - !<own> a0ce28d3-60ad-419c-a61f-574ed02a9e98
 - !<SceneObject/fc4122fa-a611-42cd-bff5-3c2f01206ed6>
   PrefabRemaps:
     []
   Name: END_HINT
-  Enabled: true
+  Enabled: false
   Layers: 1048576
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}

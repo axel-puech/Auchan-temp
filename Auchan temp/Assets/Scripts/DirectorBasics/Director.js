@@ -12,14 +12,11 @@ function OnStart() {
 //global.touchSystem.touchBlocking = true
 function OnSceneEnded(sceneName, params) {
   switch (sceneName) {
-    case "Intro":
-      director.GoToScene("Experience", false, false);
-      break;
     case "Experience":
       director.GoToScene("Outro", false, false);
       break;
     case "Outro":
-      director.GoToScene("Intro", false, false);
+      director.GoToScene("Experience", false, false);
       break;
   }
 }
