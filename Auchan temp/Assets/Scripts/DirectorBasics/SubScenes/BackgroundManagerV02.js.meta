@@ -1,0 +1,45 @@
+- !<AssetImportMetadata/b16eeef1-b45c-481e-9aea-982ba96429f8>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 4ba72680-5c3f-44cc-8867-9905c5e478d1
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 4ba72680-5c3f-44cc-8867-9905c5e478d1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 3a8592d1-9fd0-4f01-a165-73a45df0bafa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/3a8592d1-9fd0-4f01-a165-73a45df0bafa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: 87e66193-9379-49fa-86f8-3024bf4d0008
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    matBackgroundV02: false
+    parent: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - parent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      matBackgroundV02: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

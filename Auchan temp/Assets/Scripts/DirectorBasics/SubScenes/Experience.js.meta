@@ -1,0 +1,95 @@
+- !<AssetImportMetadata/b3c2efb0-7537-4e63-8b37-5b338bd93deb>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> ddc1d75f-9415-4940-8f28-0572fcc4da63
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> ddc1d75f-9415-4940-8f28-0572fcc4da63
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> e2df110e-bcf8-4bc7-9ba2-a8441bc07035
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/e2df110e-bcf8-4bc7-9ba2-a8441bc07035>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: fd2d4cf6-4759-7c52-5d71-6e076ac520b5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    animDuration: false
+    answerLeft: false
+    answerLeftTexture: false
+    answerRight: false
+    answerRightTexture: false
+    answerSelect: false
+    beforeStart: false
+    betweenRoundDelay: false
+    endOfQuizzDelay: false
+    flareLeft: false
+    flareRight: false
+    parent: false
+    parentLeft: false
+    parentRight: false
+    particlesLeft: false
+    particlesRight: false
+    question: false
+    questionPop: false
+    quizzMaterials: false
+    reactivateTrackingDelay: false
+    resetDelay: false
+    rotationAmount: false
+    scaleDownAmount: false
+    scaleUpAmount: false
+    tiltHint: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - parent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      quizzMaterials: !<reference.Material[]>
+        []
+      animDuration: 0.500000
+      rotationAmount: 0.100000
+      betweenRoundDelay: !<float> 1.000000
+      resetDelay: !<float> 1.000000
+      reactivateTrackingDelay: !<float> 1.000000
+      endOfQuizzDelay: !<float> 1.000000
+      beforeStart: !<float> 1.000000
+      scaleUpAmount: 0.200000
+      scaleDownAmount: 0.200000
+      parentLeft: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      answerLeft: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      flareLeft: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      particlesLeft: !<reference.VFXComponent> 00000000-0000-0000-0000-000000000000
+      parentRight: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      answerRight: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      flareRight: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      particlesRight: !<reference.VFXComponent> 00000000-0000-0000-0000-000000000000
+      question: !<reference.Texture[]>
+        []
+      answerLeftTexture: !<reference.Texture[]>
+        []
+      answerRightTexture: !<reference.Texture[]>
+        []
+      answerSelect: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      questionPop: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      tiltHint: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
